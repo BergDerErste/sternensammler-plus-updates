@@ -10,7 +10,7 @@
 ## 0.6.3 · 28 October 2026
 
 - The album lets you keep memories with notes from parents and save a yearbook.
-- Your animal can live in the observatory, woodland cottage or underwater room.
+- Your animal can live in the Observatory, Forest house or Underwater room.
 - The medal wall has eight new medals and three spots for your favourites.
 
 ---
