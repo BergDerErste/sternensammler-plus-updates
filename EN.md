@@ -2,6 +2,15 @@
 
 [Deutsch](README.md) · [All versions](https://github.com/BergDerErste/sternensammler-plus-updates/releases)
 
+## 0.9.13 · Notes dated 30 December 2026
+
+- Rewards can now cost more than 99 stars. When you add or edit a reward, you can see how many more stars each child needs and roughly how long it will take to save up.
+- The estimate uses the last 28 days of activity and takes spent stars and undone tasks into account.
+- Today shows open tasks first. You can expand completed tasks and see which rewards your child can already afford at the top of the rewards list.
+- Before restoring a save, you can see what will change for each child. When merging progress from two phones, you can tell reading days, gifted stars and streak bonuses apart.
+- Double-tapping won’t confirm a deletion. The timer rings only once, even if you switch screens.
+- If storage fills up, completed steps stay checked. Once you free up space, you can try saving rewards and vouchers again and confirm the weekly chest.
+
 ## 0.9.12 · Notes dated 30 December 2026
 
 - In the parent area, you can compare up to three daily saves and a copy from before the last purchase. You can see what will change before restoring a save.
